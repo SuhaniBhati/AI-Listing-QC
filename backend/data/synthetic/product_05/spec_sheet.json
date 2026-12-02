@@ -1,0 +1,36 @@
+{
+  "brand": "AquaLife",
+  "product_name": "AquaLife HydroMax Insulated Water Bottle",
+  "sku": "AL-HM-1L-BLK",
+  "category": "Water Bottle",
+  "pricing": {
+    "mrp": 1299,
+    "selling_price": 899,
+    "currency": "INR"
+  },
+  "capacity_ml": 1000,
+  "material": "Food-grade 304 Stainless Steel",
+  "insulation": {
+    "type": "Double-wall vacuum",
+    "hot_hours": 12,
+    "cold_hours": 24
+  },
+  "lid_type": "Flip-top with locking mechanism",
+  "leak_proof": true,
+  "bpa_free": true,
+  "dishwasher_safe": false,
+  "weight_grams": 320,
+  "height_mm": 285,
+  "diameter_mm": 75,
+  "colors_available": ["Black", "Silver", "Blue"],
+  "in_the_box": [
+    "AquaLife HydroMax Water Bottle",
+    "Cleaning Brush",
+    "User Manual"
+  ],
+  "warranty": {
+    "duration": "1 year",
+    "type": "Manufacturer Warranty"
+  },
+  "country_of_origin": "India"
+}

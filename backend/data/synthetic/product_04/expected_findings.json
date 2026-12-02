@@ -1,0 +1,37 @@
+[
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Listing claims boost up to 5.2 GHz, spec shows 4.6 GHz max boost",
+    "evidence_path": "processor.boost_ghz",
+    "evidence_value": 4.6
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Listing claims 144 Hz refresh rate, spec shows 60 Hz",
+    "evidence_path": "display.refresh_rate_hz",
+    "evidence_value": 60
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "critical",
+    "description": "Listing claims dedicated NVIDIA GeForce graphics, spec shows no dedicated GPU",
+    "evidence_path": "graphics.dedicated",
+    "evidence_value": false
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Listing claims 10 hours battery, spec shows 8 hours",
+    "evidence_path": "battery.life_hours",
+    "evidence_value": 8
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Listing claims fast charging support, spec shows fast_charge=false",
+    "evidence_path": "battery.fast_charge",
+    "evidence_value": false
+  }
+]

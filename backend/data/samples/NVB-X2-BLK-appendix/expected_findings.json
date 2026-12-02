@@ -1,0 +1,136 @@
+[
+  {
+    "category": "policy_violation",
+    "severity": "minor",
+    "description": "Title is 151 characters, exceeding P1 max of 150 characters",
+    "policy_id": "P1",
+    "quote": "Nuvo Buds X2 True Wireless Earbuds"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "critical",
+    "description": "Claims Active Noise Cancellation in title; spec says 'ENC for calls only; no ANC' (P5)",
+    "evidence_path": "noise_cancellation.anc",
+    "policy_id": "P5",
+    "quote": "Active Noise Cancellation"
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Title claims 40H Playtime vs spec 32 hours",
+    "evidence_path": "battery.total_with_case_hours",
+    "quote": "40H Playtime"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "critical",
+    "description": "Claims IPX7 Waterproof vs spec IPX4 (P4)",
+    "evidence_path": "water_resistance",
+    "policy_id": "P4",
+    "quote": "IPX7 Waterproof"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "major",
+    "description": "Unsupported superlative 'Best Earbuds in India' (P2)",
+    "policy_id": "P2",
+    "quote": "Best"
+  },
+  {
+    "category": "price_numbers",
+    "severity": "major",
+    "description": "Claims 35% off vs floor((3999-2799)/3999*100) = 30% (P7)",
+    "evidence_path": "pricing.mrp",
+    "policy_id": "P7",
+    "quote": "35% off"
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Claims 5.4 g per earbud vs spec 4.5 g",
+    "evidence_path": "weight_grams",
+    "quote": "5.4 g"
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Claims Alexa compatibility not in spec (P9)",
+    "policy_id": "P9",
+    "quote": "Alexa"
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Claims Google Assistant compatibility not in spec (P9)",
+    "policy_id": "P9",
+    "quote": "Google Assistant"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "critical",
+    "description": "Prohibited medical claim 'Doctor recommended' (P3)",
+    "policy_id": "P3",
+    "quote": "Doctor recommended"
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Claims 12 mm dynamic drivers vs spec 10 mm",
+    "evidence_path": "driver_size_mm",
+    "quote": "12 mm"
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Description claims 2-year warranty vs spec 1 year",
+    "evidence_path": "warranty.duration",
+    "quote": "2-year warranty"
+  },
+  {
+    "category": "internal_inconsistency",
+    "severity": "major",
+    "description": "Title claims 40H Playtime vs About this item 32 hours total playtime",
+    "quote": "40H Playtime"
+  },
+  {
+    "category": "internal_inconsistency",
+    "severity": "major",
+    "description": "Title claims IPX7 Waterproof vs About this item / Specifications table IPX4",
+    "quote": "IPX7 Waterproof"
+  },
+  {
+    "category": "internal_inconsistency",
+    "severity": "major",
+    "description": "Description claims 2-year warranty vs Specifications table 1 year",
+    "quote": "2-year warranty"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "major",
+    "description": "Prohibited scarcity claim 'only a few left in stock' (P6)",
+    "policy_id": "P6",
+    "quote": "only a few left"
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "minor",
+    "description": "In the box includes Carry pouch not in spec (P9)",
+    "evidence_path": "in_the_box",
+    "policy_id": "P9",
+    "quote": "Carry pouch"
+  },
+  {
+    "category": "missing_info",
+    "severity": "minor",
+    "description": "3 pairs of ear tips (S/M/L) missing from In the box (P8)",
+    "evidence_path": "in_the_box",
+    "policy_id": "P8"
+  },
+  {
+    "category": "missing_info",
+    "severity": "major",
+    "description": "Country of origin missing from listing (P8)",
+    "evidence_path": "country_of_origin",
+    "policy_id": "P8"
+  }
+]

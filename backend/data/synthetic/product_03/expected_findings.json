@@ -1,0 +1,23 @@
+[
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Listing claims built-in FM radio but spec shows fm_radio=false",
+    "evidence_path": "features.fm_radio",
+    "evidence_value": false
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Listing claims USB music playback but spec shows usb_playback=false",
+    "evidence_path": "features.usb_playback",
+    "evidence_value": false
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "minor",
+    "description": "noise-cancelling microphone not in spec",
+    "policy_id": "P9",
+    "quote": "noise-cancelling microphone"
+  }
+]

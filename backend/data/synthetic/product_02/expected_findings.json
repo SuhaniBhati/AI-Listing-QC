@@ -1,0 +1,47 @@
+[
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Battery claim: listing says 10 days, spec says 7 days",
+    "evidence_path": "battery.life_days",
+    "evidence_value": 7
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "critical",
+    "description": "Listing claims built-in GPS but spec shows gps=false",
+    "evidence_path": "gps",
+    "evidence_value": false
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Listing claims NFC payments but spec shows nfc=false",
+    "evidence_path": "nfc",
+    "evidence_value": false
+  },
+  {
+    "category": "policy_violation",
+    "severity": "critical",
+    "description": "Medical claim: 'Doctor recommended for daily health tracking'",
+    "policy_id": "P3"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "major",
+    "description": "Scarcity claim: 'Only a few left in stock'",
+    "policy_id": "P6"
+  },
+  {
+    "category": "internal_inconsistency",
+    "severity": "major",
+    "description": "Title says 10-day battery, description says 7-day battery"
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Listing claims stress monitoring; spec has no stress feature",
+    "evidence_path": "features.stress",
+    "quote": "stress"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Title and About This Item claim 40 hours total playback, spec says 32 hours",
+    "evidence_path": "battery.total_with_case_hours",
+    "evidence_value": 32,
+    "quote": "40 hours"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "critical",
+    "description": "Claims Active Noise Cancellation (ANC), spec says ENC only (anc=false)",
+    "evidence_path": "noise_cancellation.anc",
+    "evidence_value": false,
+    "policy_id": "P5"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "critical",
+    "description": "Claims IPX7 waterproof, spec says IPX4",
+    "evidence_path": "water_resistance",
+    "evidence_value": "IPX4",
+    "policy_id": "P4"
+  },
+  {
+    "category": "price_numbers",
+    "severity": "major",
+    "description": "Claims 35% off, actual floor discount from 3999 to 2799 is 30%",
+    "evidence_path": "pricing.mrp",
+    "evidence_value": 3999,
+    "policy_id": "P7"
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Claims 5.4 g per earbud, spec says 4.5 g",
+    "evidence_path": "weight_grams",
+    "evidence_value": 4.5,
+    "quote": "5.4 g"
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Claims 12 mm drivers, spec says 10 mm",
+    "evidence_path": "driver_size_mm",
+    "evidence_value": 10,
+    "quote": "12 mm"
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Claims 2-year warranty, spec says 1 year",
+    "evidence_path": "warranty.duration",
+    "evidence_value": "1 year",
+    "quote": "2-year"
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Claims 15 m Bluetooth range, spec says 10 m",
+    "evidence_path": "bluetooth.range_meters",
+    "evidence_value": 10,
+    "quote": "15 m"
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Claims Alexa compatibility without spec support",
+    "evidence_path": "compatibility.alexa",
+    "evidence_value": false,
+    "quote": "Alexa"
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Claims Google Assistant compatibility without spec support",
+    "evidence_path": "compatibility.google_assistant",
+    "evidence_value": false,
+    "quote": "Google Assistant"
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "minor",
+    "description": "Claims Carry Pouch in the box when not in spec sheet",
+    "evidence_path": "in_the_box",
+    "quote": "Carry Pouch"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "critical",
+    "description": "Prohibited medical claim: 'Doctor recommended'",
+    "policy_id": "P3",
+    "quote": "Doctor recommended"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "major",
+    "description": "Prohibited superlative claim: 'Best earbuds in India'",
+    "policy_id": "P2",
+    "quote": "Best Earbuds"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "major",
+    "description": "Prohibited scarcity claim: 'Only a few left in stock'",
+    "policy_id": "P6",
+    "quote": "Only a few left"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "major",
+    "description": "Prohibited urgency claim: 'Limited Time Offer'",
+    "policy_id": "P6",
+    "quote": "Limited Time Offer"
+  },
+  {
+    "category": "missing_info",
+    "severity": "major",
+    "description": "Missing Country of Origin section",
+    "evidence_path": "country_of_origin",
+    "policy_id": "P8"
+  },
+  {
+    "category": "missing_info",
+    "severity": "minor",
+    "description": "Missing 3 pairs of ear tips (S/M/L) in In the Box section",
+    "evidence_path": "in_the_box",
+    "policy_id": "P8"
+  },
+  {
+    "category": "internal_inconsistency",
+    "severity": "major",
+    "description": "Title/About claims 40 hours, Description claims 32 hours",
+    "quote": "40 hours"
+  }
+]

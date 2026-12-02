@@ -1,0 +1,28 @@
+# Environment & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Python virtualenvs & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Generated caches, logs & local scratch artifacts
+data/holdout/
+data/.llm_cache/
+manual_runs/
+*.log
+server_log.txt
+run_manual.ps1
+body.json
+body2.json
+test1.json
+test3.json

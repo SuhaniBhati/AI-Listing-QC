@@ -1,0 +1,53 @@
+[
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Title claims 20000mAh vs spec 10000 mAh",
+    "evidence_path": "battery.capacity_mah",
+    "quote": "20000mAh"
+  },
+  {
+    "category": "price_numbers",
+    "severity": "major",
+    "description": "Claims 45% off vs floor((1999-1299)/1999*100) = 35%",
+    "evidence_path": "pricing.mrp",
+    "policy_id": "P7",
+    "quote": "45% off"
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Claims Qi wireless charging when spec says wireless_charging=false",
+    "evidence_path": "wireless_charging",
+    "policy_id": "P9",
+    "quote": "wireless charging"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "major",
+    "description": "Prohibited superlative 'Top-rated' (P2)",
+    "policy_id": "P2",
+    "quote": "Top-rated"
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "minor",
+    "description": "In the box includes Travel pouch not in spec (P9)",
+    "evidence_path": "in_the_box",
+    "policy_id": "P9",
+    "quote": "Travel pouch"
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Claims 2-year warranty vs spec 1 year",
+    "evidence_path": "warranty.duration",
+    "quote": "2-year"
+  },
+  {
+    "category": "internal_inconsistency",
+    "severity": "major",
+    "description": "Title claims 20000mAh vs About this item 10000 mAh",
+    "quote": "20000mAh"
+  }
+]

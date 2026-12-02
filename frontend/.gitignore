@@ -1,0 +1,12 @@
+# Environment & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+*.tsbuildinfo

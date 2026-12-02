@@ -1,0 +1,47 @@
+{
+  "brand": "PowerVault",
+  "product_name": "PowerVault Pro 20000 mAh Power Bank",
+  "sku": "PV-PRO-20K-BLK",
+  "category": "Power Bank",
+  "pricing": {
+    "mrp": 2499,
+    "selling_price": 1799,
+    "currency": "INR"
+  },
+  "capacity_mah": 20000,
+  "output_ports": {
+    "usb_a": 2,
+    "usb_c": 1
+  },
+  "max_output_watts": 18,
+  "fast_charging": {
+    "supported": true,
+    "standard": "PD 3.0",
+    "max_watts": 18
+  },
+  "wireless_charging": false,
+  "input": {
+    "usb_c": true,
+    "micro_usb": false,
+    "max_input_watts": 18
+  },
+  "weight_grams": 420,
+  "dimensions_mm": {
+    "length": 165,
+    "width": 76,
+    "height": 22
+  },
+  "battery_cycles": 500,
+  "safety_features": ["overcharge protection", "short circuit protection", "temperature control"],
+  "in_the_box": [
+    "PowerVault Pro 20000 mAh Power Bank",
+    "USB Type-C to USB-C Cable",
+    "User Manual"
+  ],
+  "warranty": {
+    "duration": "18 months",
+    "type": "Manufacturer Warranty"
+  },
+  "country_of_origin": "China",
+  "certifications": ["BIS", "CE"]
+}

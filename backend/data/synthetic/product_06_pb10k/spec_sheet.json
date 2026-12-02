@@ -1,0 +1,25 @@
+{
+  "sku": "PB-10K-WHT",
+  "product_name": "VoltCore Slim 10000mAh Power Bank",
+  "brand": "VoltCore",
+  "category": "Electronics > Mobile Accessories > Power Banks",
+  "colour": "Pearl White",
+  "mrp_inr": 1999,
+  "selling_price_inr": 1299,
+  "battery": {
+    "capacity_mah": 10000
+  },
+  "charging": {
+    "port": "USB Type-C + USB-A",
+    "fast_charge": "22.5W PD fast charging"
+  },
+  "wireless_charging": false,
+  "weight_grams": 215,
+  "in_the_box": [
+    "VoltCore Slim 10000mAh Power Bank",
+    "USB Type-C cable",
+    "User manual"
+  ],
+  "warranty": "1 year manufacturer warranty",
+  "country_of_origin": "India"
+}

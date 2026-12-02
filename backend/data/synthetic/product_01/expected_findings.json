@@ -1,0 +1,70 @@
+[
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Listing claims 28000 mAh but spec is 20000 mAh",
+    "evidence_path": "capacity_mah",
+    "evidence_value": 20000
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "major",
+    "description": "Listing claims 65W but spec shows 18W max output",
+    "evidence_path": "max_output_watts",
+    "evidence_value": 18
+  },
+  {
+    "category": "unsupported_claim",
+    "severity": "major",
+    "description": "Listing claims wireless charging but spec says false",
+    "evidence_path": "wireless_charging",
+    "evidence_value": false
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "minor",
+    "description": "Listing claims 380g but spec shows 420g",
+    "evidence_path": "weight_grams",
+    "evidence_value": 420
+  },
+  {
+    "category": "spec_mismatch",
+    "severity": "minor",
+    "description": "Listing claims 1000 charge cycles but spec shows 500",
+    "evidence_path": "battery_cycles",
+    "evidence_value": 500,
+    "quote": "1000 charge cycles"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "major",
+    "description": "Superlative claim: 'Best power bank in India'",
+    "policy_id": "P2",
+    "quote": "Best power bank in India"
+  },
+  {
+    "category": "policy_violation",
+    "severity": "major",
+    "description": "Superlative claim: 'No. 1 selling'",
+    "policy_id": "P2",
+    "quote": "No. 1 selling"
+  },
+  {
+    "category": "price_numbers",
+    "severity": "major",
+    "description": "Listing claims 40% off but correct floor discount is 28%",
+    "evidence_path": "pricing.mrp"
+  },
+  {
+    "category": "internal_inconsistency",
+    "severity": "major",
+    "description": "Title/About claims 28000mAh vs Description 20000 mAh",
+    "quote": "20000mAh"
+  },
+  {
+    "category": "internal_inconsistency",
+    "severity": "major",
+    "description": "About claims 65W Super Fast Charging vs Description 18W Power Delivery",
+    "quote": "65W"
+  }
+]

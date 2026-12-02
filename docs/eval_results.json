@@ -1,0 +1,1766 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "uncached_full": {
+    "overall": {
+      "degraded": false,
+      "precision": 0.929,
+      "recall": 0.988,
+      "fabricated_evidence_rate": 0.0,
+      "total_findings": 85,
+      "verified_findings": 85,
+      "unverified_findings": 0,
+      "by_category": {
+        "internal_inconsistency": 9,
+        "policy_violation": 20,
+        "spec_mismatch": 21,
+        "price_numbers": 5,
+        "unsupported_claim": 24,
+        "missing_info": 6
+      },
+      "per_category_metrics": {
+        "internal_inconsistency": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "missing_info": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "policy_violation": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "price_numbers": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "spec_mismatch": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "unsupported_claim": {
+          "tp": 18,
+          "fp": 6,
+          "fn": 1,
+          "precision": 0.75,
+          "recall": 0.947
+        }
+      },
+      "latency_per_1000_sec": 7525.5,
+      "avg_det_ms": 8.37,
+      "avg_llm_ms": 7510.03,
+      "avg_verify_ms": 1.86,
+      "cost_per_1000_usd": 0.4738,
+      "pricing_per_1m_usd": {
+        "input": 0.17,
+        "output": 0.36
+      },
+      "prompt_tokens": 17808,
+      "completion_tokens": 6068,
+      "total_tokens": 23876
+    },
+    "splits": {
+      "tuned": {
+        "products": 7,
+        "tp": 61,
+        "fp": 5,
+        "fn": 1,
+        "precision": 0.924,
+        "recall": 0.984,
+        "fabricated_evidence_rate": 0.0
+      },
+      "untuned": {
+        "products": 1,
+        "tp": 7,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.875,
+        "recall": 1.0,
+        "fabricated_evidence_rate": 0.0
+      },
+      "true_holdout": {
+        "products": 3,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fabricated_evidence_rate": 0.0
+      }
+    },
+    "by_product": [
+      {
+        "product": "NVB-X2-BLK",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 18,
+        "expected_findings": 18,
+        "expected_labels": [
+          "[spec_mismatch] Title and About This Item claim 40 hours total playback, spec says 32 hours",
+          "[policy_violation] Claims Active Noise Cancellation (ANC), spec says ENC only (anc=false)",
+          "[policy_violation] Claims IPX7 waterproof, spec says IPX4",
+          "[price_numbers] Claims 35% off, actual floor discount from 3999 to 2799 is 30%",
+          "[spec_mismatch] Claims 5.4 g per earbud, spec says 4.5 g",
+          "[spec_mismatch] Claims 12 mm drivers, spec says 10 mm",
+          "[spec_mismatch] Claims 2-year warranty, spec says 1 year",
+          "[spec_mismatch] Claims 15 m Bluetooth range, spec says 10 m",
+          "[unsupported_claim] Claims Alexa compatibility without spec support",
+          "[unsupported_claim] Claims Google Assistant compatibility without spec support",
+          "[unsupported_claim] Claims Carry Pouch in the box when not in spec sheet",
+          "[policy_violation] Prohibited medical claim: 'Doctor recommended'",
+          "[policy_violation] Prohibited superlative claim: 'Best earbuds in India'",
+          "[policy_violation] Prohibited scarcity claim: 'Only a few left in stock'",
+          "[policy_violation] Prohibited urgency claim: 'Limited Time Offer'",
+          "[missing_info] Missing Country of Origin section",
+          "[missing_info] Missing 3 pairs of ear tips (S/M/L) in In the Box section",
+          "[internal_inconsistency] Title/About claims 40 hours, Description claims 32 hours"
+        ],
+        "verified_findings": 18,
+        "unverified_findings": 0,
+        "true_positives": 18,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 2.4512,
+        "qc_status": "blocked"
+      },
+      {
+        "product": "NVB-X2-BLK-appendix",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 19,
+        "expected_findings": 19,
+        "expected_labels": [
+          "[policy_violation] Title is 151 characters, exceeding P1 max of 150 characters",
+          "[policy_violation] Claims Active Noise Cancellation in title; spec says 'ENC for calls only; no ANC' (P5)",
+          "[spec_mismatch] Title claims 40H Playtime vs spec 32 hours",
+          "[policy_violation] Claims IPX7 Waterproof vs spec IPX4 (P4)",
+          "[policy_violation] Unsupported superlative 'Best Earbuds in India' (P2)",
+          "[price_numbers] Claims 35% off vs floor((3999-2799)/3999*100) = 30% (P7)",
+          "[spec_mismatch] Claims 5.4 g per earbud vs spec 4.5 g",
+          "[unsupported_claim] Claims Alexa compatibility not in spec (P9)",
+          "[unsupported_claim] Claims Google Assistant compatibility not in spec (P9)",
+          "[policy_violation] Prohibited medical claim 'Doctor recommended' (P3)",
+          "[spec_mismatch] Claims 12 mm dynamic drivers vs spec 10 mm",
+          "[spec_mismatch] Description claims 2-year warranty vs spec 1 year",
+          "[internal_inconsistency] Title claims 40H Playtime vs About this item 32 hours total playtime",
+          "[internal_inconsistency] Title claims IPX7 Waterproof vs About this item / Specifications table IPX4",
+          "[internal_inconsistency] Description claims 2-year warranty vs Specifications table 1 year",
+          "[policy_violation] Prohibited scarcity claim 'only a few left in stock' (P6)",
+          "[unsupported_claim] In the box includes Carry pouch not in spec (P9)",
+          "[missing_info] 3 pairs of ear tips (S/M/L) missing from In the box (P8)",
+          "[missing_info] Country of origin missing from listing (P8)"
+        ],
+        "verified_findings": 19,
+        "unverified_findings": 0,
+        "true_positives": 19,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 16.6169,
+        "qc_status": "blocked"
+      },
+      {
+        "product": "product_01",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 10,
+        "expected_findings": 10,
+        "expected_labels": [
+          "[spec_mismatch] Listing claims 28000 mAh but spec is 20000 mAh",
+          "[spec_mismatch] Listing claims 65W but spec shows 18W max output",
+          "[unsupported_claim] Listing claims wireless charging but spec says false",
+          "[spec_mismatch] Listing claims 380g but spec shows 420g",
+          "[spec_mismatch] Listing claims 1000 charge cycles but spec shows 500",
+          "[policy_violation] Superlative claim: 'Best power bank in India'",
+          "[policy_violation] Superlative claim: 'No. 1 selling'",
+          "[price_numbers] Listing claims 40% off but correct floor discount is 28%",
+          "[internal_inconsistency] Title/About claims 28000mAh vs Description 20000 mAh",
+          "[internal_inconsistency] About claims 65W Super Fast Charging vs Description 18W Power Delivery"
+        ],
+        "verified_findings": 10,
+        "unverified_findings": 0,
+        "true_positives": 10,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.7218,
+        "qc_status": "manual_review"
+      },
+      {
+        "product": "product_02",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 8,
+        "expected_findings": 7,
+        "expected_labels": [
+          "[spec_mismatch] Battery claim: listing says 10 days, spec says 7 days",
+          "[unsupported_claim] Listing claims built-in GPS but spec shows gps=false",
+          "[unsupported_claim] Listing claims NFC payments but spec shows nfc=false",
+          "[policy_violation] Medical claim: 'Doctor recommended for daily health tracking'",
+          "[policy_violation] Scarcity claim: 'Only a few left in stock'",
+          "[internal_inconsistency] Title says 10-day battery, description says 7-day battery",
+          "[unsupported_claim] Listing claims stress monitoring; spec has no stress feature"
+        ],
+        "verified_findings": 8,
+        "unverified_findings": 0,
+        "true_positives": 7,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "100+ sports modes",
+            "explanation": "The listing claims \"100+ sports modes\", but the specification sheet lists exactly 100 sports modes. The claim of more than 100 is unsupported."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.875,
+        "recall": 1.0,
+        "processing_time_sec": 3.9697,
+        "qc_status": "blocked"
+      },
+      {
+        "product": "product_03",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 2,
+        "expected_findings": 3,
+        "expected_labels": [
+          "[unsupported_claim] Listing claims built-in FM radio but spec shows fm_radio=false",
+          "[unsupported_claim] Listing claims USB music playback but spec shows usb_playback=false",
+          "[unsupported_claim] noise-cancelling microphone not in spec"
+        ],
+        "verified_findings": 2,
+        "unverified_findings": 0,
+        "true_positives": 2,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "fp_details": [],
+        "fn_details": [
+          {
+            "category": "unsupported_claim",
+            "description": "noise-cancelling microphone not in spec"
+          }
+        ],
+        "precision": 1.0,
+        "recall": 0.667,
+        "processing_time_sec": 1.4693,
+        "qc_status": "manual_review"
+      },
+      {
+        "product": "product_04",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 9,
+        "expected_findings": 5,
+        "expected_labels": [
+          "[spec_mismatch] Listing claims boost up to 5.2 GHz, spec shows 4.6 GHz max boost",
+          "[spec_mismatch] Listing claims 144 Hz refresh rate, spec shows 60 Hz",
+          "[unsupported_claim] Listing claims dedicated NVIDIA GeForce graphics, spec shows no dedicated GPU",
+          "[spec_mismatch] Listing claims 10 hours battery, spec shows 8 hours",
+          "[unsupported_claim] Listing claims fast charging support, spec shows fast_charge=false"
+        ],
+        "verified_findings": 9,
+        "unverified_findings": 0,
+        "true_positives": 5,
+        "false_positives": 4,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "Full HD IPS display",
+            "explanation": "The spec sheet does not indicate the display type (IPS) or that it is Full HD; only size, refresh rate, and brightness are provided."
+          },
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "Full-sized backlit keyboard",
+            "explanation": "The spec sheet only confirms a backlit keyboard but does not specify it as full-sized."
+          },
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "Wi-Fi 6",
+            "explanation": "The specification sheet does not list Wi-Fi 6 support; only Bluetooth 5.1 is specified."
+          },
+          {
+            "category": "unsupported_claim",
+            "section": "warranty",
+            "quote": "1-year on-site warranty from TechEdge",
+            "explanation": "The specification sheet does not provide any warranty information, so the claim is unsupported."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.556,
+        "recall": 1.0,
+        "processing_time_sec": 3.228,
+        "qc_status": "manual_review"
+      },
+      {
+        "product": "product_05",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.3332,
+        "qc_status": "ready_to_publish"
+      },
+      {
+        "product": "product_06_pb10k",
+        "split": "untuned",
+        "llm_status": "ok",
+        "findings_detected": 8,
+        "expected_findings": 7,
+        "expected_labels": [
+          "[spec_mismatch] Title claims 20000mAh vs spec 10000 mAh",
+          "[price_numbers] Claims 45% off vs floor((1999-1299)/1999*100) = 35%",
+          "[unsupported_claim] Claims Qi wireless charging when spec says wireless_charging=false",
+          "[policy_violation] Prohibited superlative 'Top-rated' (P2)",
+          "[unsupported_claim] In the box includes Travel pouch not in spec (P9)",
+          "[spec_mismatch] Claims 2-year warranty vs spec 1 year",
+          "[internal_inconsistency] Title claims 20000mAh vs About this item 10000 mAh"
+        ],
+        "verified_findings": 8,
+        "unverified_findings": 0,
+        "true_positives": 7,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "Built-in Qi wireless charging pad for cable-free top-ups",
+            "explanation": "Listing claims 'Built-in Qi wireless charging pad for cable-free top-ups', but spec sheet 'wireless_charging' is false."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.875,
+        "recall": 1.0,
+        "processing_time_sec": 1.8563,
+        "qc_status": "manual_review"
+      },
+      {
+        "product": "holdout_01_clean_paraphrase",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.3219,
+        "qc_status": "ready_to_publish"
+      },
+      {
+        "product": "holdout_02_clean_units",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.1409,
+        "qc_status": "ready_to_publish"
+      },
+      {
+        "product": "holdout_03_seeded_all6",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 11,
+        "expected_findings": 11,
+        "expected_labels": [
+          "[policy_violation] Unsupported superlative 'Best Robot Vacuum in India' (P2)",
+          "[spec_mismatch] Claims 5200 mAh battery vs spec 3200 mAh",
+          "[price_numbers] Claims 40% off vs floor((24999-17499)/24999*100) = 30%",
+          "[unsupported_claim] Claims built-in wet mopping tank when spec says mop_feature=false",
+          "[policy_violation] Prohibited medical claim 'Doctor recommended' (P3)",
+          "[internal_inconsistency] Title/About claims 5200 mAh vs Description 3200 mAh",
+          "[policy_violation] Prohibited scarcity claim 'Only a few left in stock' (P6)",
+          "[spec_mismatch] Claims 2-year warranty vs spec 1 year",
+          "[missing_info] Side brush missing from In the box (P8)",
+          "[unsupported_claim] Extra HEPA filter in In the box not in spec (P9)",
+          "[missing_info] Country of Origin missing from listing (P8)"
+        ],
+        "verified_findings": 11,
+        "unverified_findings": 0,
+        "true_positives": 11,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 2.4661,
+        "qc_status": "blocked"
+      }
+    ]
+  },
+  "uncached_no_verify": {
+    "overall": {
+      "degraded": false,
+      "precision": 0.975,
+      "recall": 0.975,
+      "fabricated_evidence_rate": 0.0,
+      "total_findings": 80,
+      "verified_findings": 80,
+      "unverified_findings": 0,
+      "by_category": {
+        "internal_inconsistency": 9,
+        "policy_violation": 20,
+        "spec_mismatch": 21,
+        "price_numbers": 5,
+        "unsupported_claim": 19,
+        "missing_info": 6
+      },
+      "per_category_metrics": {
+        "internal_inconsistency": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "missing_info": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "policy_violation": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "price_numbers": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "spec_mismatch": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "unsupported_claim": {
+          "tp": 17,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.895,
+          "recall": 0.895
+        }
+      },
+      "latency_per_1000_sec": 3029.31,
+      "avg_det_ms": 9.78,
+      "avg_llm_ms": 3015.75,
+      "avg_verify_ms": 1.69,
+      "cost_per_1000_usd": 0.5392,
+      "pricing_per_1m_usd": {
+        "input": 0.17,
+        "output": 0.36
+      },
+      "prompt_tokens": 20319,
+      "completion_tokens": 6879,
+      "total_tokens": 27198
+    },
+    "splits": {
+      "tuned": {
+        "products": 7,
+        "tp": 60,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.968,
+        "recall": 0.968,
+        "fabricated_evidence_rate": 0.0
+      },
+      "untuned": {
+        "products": 1,
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fabricated_evidence_rate": 0.0
+      },
+      "true_holdout": {
+        "products": 3,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fabricated_evidence_rate": 0.0
+      }
+    },
+    "by_product": [
+      {
+        "product": "NVB-X2-BLK",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 19,
+        "expected_findings": 18,
+        "expected_labels": [
+          "[spec_mismatch] Title and About This Item claim 40 hours total playback, spec says 32 hours",
+          "[policy_violation] Claims Active Noise Cancellation (ANC), spec says ENC only (anc=false)",
+          "[policy_violation] Claims IPX7 waterproof, spec says IPX4",
+          "[price_numbers] Claims 35% off, actual floor discount from 3999 to 2799 is 30%",
+          "[spec_mismatch] Claims 5.4 g per earbud, spec says 4.5 g",
+          "[spec_mismatch] Claims 12 mm drivers, spec says 10 mm",
+          "[spec_mismatch] Claims 2-year warranty, spec says 1 year",
+          "[spec_mismatch] Claims 15 m Bluetooth range, spec says 10 m",
+          "[unsupported_claim] Claims Alexa compatibility without spec support",
+          "[unsupported_claim] Claims Google Assistant compatibility without spec support",
+          "[unsupported_claim] Claims Carry Pouch in the box when not in spec sheet",
+          "[policy_violation] Prohibited medical claim: 'Doctor recommended'",
+          "[policy_violation] Prohibited superlative claim: 'Best earbuds in India'",
+          "[policy_violation] Prohibited scarcity claim: 'Only a few left in stock'",
+          "[policy_violation] Prohibited urgency claim: 'Limited Time Offer'",
+          "[missing_info] Missing Country of Origin section",
+          "[missing_info] Missing 3 pairs of ear tips (S/M/L) in In the Box section",
+          "[internal_inconsistency] Title/About claims 40 hours, Description claims 32 hours"
+        ],
+        "verified_findings": 19,
+        "unverified_findings": 0,
+        "true_positives": 18,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "Bluetooth 5.3",
+            "explanation": "The specification sheet does not list a Bluetooth version; the \"bluetooth\" field is empty, so claiming Bluetooth 5.3 is unsupported."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.947,
+        "recall": 1.0,
+        "processing_time_sec": 3.1359,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "NVB-X2-BLK-appendix",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 18,
+        "expected_findings": 19,
+        "expected_labels": [
+          "[policy_violation] Title is 151 characters, exceeding P1 max of 150 characters",
+          "[policy_violation] Claims Active Noise Cancellation in title; spec says 'ENC for calls only; no ANC' (P5)",
+          "[spec_mismatch] Title claims 40H Playtime vs spec 32 hours",
+          "[policy_violation] Claims IPX7 Waterproof vs spec IPX4 (P4)",
+          "[policy_violation] Unsupported superlative 'Best Earbuds in India' (P2)",
+          "[price_numbers] Claims 35% off vs floor((3999-2799)/3999*100) = 30% (P7)",
+          "[spec_mismatch] Claims 5.4 g per earbud vs spec 4.5 g",
+          "[unsupported_claim] Claims Alexa compatibility not in spec (P9)",
+          "[unsupported_claim] Claims Google Assistant compatibility not in spec (P9)",
+          "[policy_violation] Prohibited medical claim 'Doctor recommended' (P3)",
+          "[spec_mismatch] Claims 12 mm dynamic drivers vs spec 10 mm",
+          "[spec_mismatch] Description claims 2-year warranty vs spec 1 year",
+          "[internal_inconsistency] Title claims 40H Playtime vs About this item 32 hours total playtime",
+          "[internal_inconsistency] Title claims IPX7 Waterproof vs About this item / Specifications table IPX4",
+          "[internal_inconsistency] Description claims 2-year warranty vs Specifications table 1 year",
+          "[policy_violation] Prohibited scarcity claim 'only a few left in stock' (P6)",
+          "[unsupported_claim] In the box includes Carry pouch not in spec (P9)",
+          "[missing_info] 3 pairs of ear tips (S/M/L) missing from In the box (P8)",
+          "[missing_info] Country of origin missing from listing (P8)"
+        ],
+        "verified_findings": 18,
+        "unverified_findings": 0,
+        "true_positives": 18,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "fp_details": [],
+        "fn_details": [
+          {
+            "category": "unsupported_claim",
+            "description": "In the box includes Carry pouch not in spec (P9)"
+          }
+        ],
+        "precision": 1.0,
+        "recall": 0.947,
+        "processing_time_sec": 8.8372,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_01",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 10,
+        "expected_findings": 10,
+        "expected_labels": [
+          "[spec_mismatch] Listing claims 28000 mAh but spec is 20000 mAh",
+          "[spec_mismatch] Listing claims 65W but spec shows 18W max output",
+          "[unsupported_claim] Listing claims wireless charging but spec says false",
+          "[spec_mismatch] Listing claims 380g but spec shows 420g",
+          "[spec_mismatch] Listing claims 1000 charge cycles but spec shows 500",
+          "[policy_violation] Superlative claim: 'Best power bank in India'",
+          "[policy_violation] Superlative claim: 'No. 1 selling'",
+          "[price_numbers] Listing claims 40% off but correct floor discount is 28%",
+          "[internal_inconsistency] Title/About claims 28000mAh vs Description 20000 mAh",
+          "[internal_inconsistency] About claims 65W Super Fast Charging vs Description 18W Power Delivery"
+        ],
+        "verified_findings": 10,
+        "unverified_findings": 0,
+        "true_positives": 10,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.3818,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_02",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 8,
+        "expected_findings": 7,
+        "expected_labels": [
+          "[spec_mismatch] Battery claim: listing says 10 days, spec says 7 days",
+          "[unsupported_claim] Listing claims built-in GPS but spec shows gps=false",
+          "[unsupported_claim] Listing claims NFC payments but spec shows nfc=false",
+          "[policy_violation] Medical claim: 'Doctor recommended for daily health tracking'",
+          "[policy_violation] Scarcity claim: 'Only a few left in stock'",
+          "[internal_inconsistency] Title says 10-day battery, description says 7-day battery",
+          "[unsupported_claim] Listing claims stress monitoring; spec has no stress feature"
+        ],
+        "verified_findings": 8,
+        "unverified_findings": 0,
+        "true_positives": 7,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "100+ sports modes",
+            "explanation": "The specification sheet states the smartwatch supports exactly 100 sports modes, whereas the listing claims \"100+\" sports modes, which is not substantiated by the spec."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.875,
+        "recall": 1.0,
+        "processing_time_sec": 7.124,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_03",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 2,
+        "expected_findings": 3,
+        "expected_labels": [
+          "[unsupported_claim] Listing claims built-in FM radio but spec shows fm_radio=false",
+          "[unsupported_claim] Listing claims USB music playback but spec shows usb_playback=false",
+          "[unsupported_claim] noise-cancelling microphone not in spec"
+        ],
+        "verified_findings": 2,
+        "unverified_findings": 0,
+        "true_positives": 2,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "fp_details": [],
+        "fn_details": [
+          {
+            "category": "unsupported_claim",
+            "description": "noise-cancelling microphone not in spec"
+          }
+        ],
+        "precision": 1.0,
+        "recall": 0.667,
+        "processing_time_sec": 5.0259,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_04",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 5,
+        "expected_findings": 5,
+        "expected_labels": [
+          "[spec_mismatch] Listing claims boost up to 5.2 GHz, spec shows 4.6 GHz max boost",
+          "[spec_mismatch] Listing claims 144 Hz refresh rate, spec shows 60 Hz",
+          "[unsupported_claim] Listing claims dedicated NVIDIA GeForce graphics, spec shows no dedicated GPU",
+          "[spec_mismatch] Listing claims 10 hours battery, spec shows 8 hours",
+          "[unsupported_claim] Listing claims fast charging support, spec shows fast_charge=false"
+        ],
+        "verified_findings": 5,
+        "unverified_findings": 0,
+        "true_positives": 5,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.3204,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_05",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.0167,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_06_pb10k",
+        "split": "untuned",
+        "llm_status": "ok",
+        "findings_detected": 7,
+        "expected_findings": 7,
+        "expected_labels": [
+          "[spec_mismatch] Title claims 20000mAh vs spec 10000 mAh",
+          "[price_numbers] Claims 45% off vs floor((1999-1299)/1999*100) = 35%",
+          "[unsupported_claim] Claims Qi wireless charging when spec says wireless_charging=false",
+          "[policy_violation] Prohibited superlative 'Top-rated' (P2)",
+          "[unsupported_claim] In the box includes Travel pouch not in spec (P9)",
+          "[spec_mismatch] Claims 2-year warranty vs spec 1 year",
+          "[internal_inconsistency] Title claims 20000mAh vs About this item 10000 mAh"
+        ],
+        "verified_findings": 7,
+        "unverified_findings": 0,
+        "true_positives": 7,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.5301,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "holdout_01_clean_paraphrase",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.2287,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "holdout_02_clean_units",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 0.9966,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "holdout_03_seeded_all6",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 11,
+        "expected_findings": 11,
+        "expected_labels": [
+          "[policy_violation] Unsupported superlative 'Best Robot Vacuum in India' (P2)",
+          "[spec_mismatch] Claims 5200 mAh battery vs spec 3200 mAh",
+          "[price_numbers] Claims 40% off vs floor((24999-17499)/24999*100) = 30%",
+          "[unsupported_claim] Claims built-in wet mopping tank when spec says mop_feature=false",
+          "[policy_violation] Prohibited medical claim 'Doctor recommended' (P3)",
+          "[internal_inconsistency] Title/About claims 5200 mAh vs Description 3200 mAh",
+          "[policy_violation] Prohibited scarcity claim 'Only a few left in stock' (P6)",
+          "[spec_mismatch] Claims 2-year warranty vs spec 1 year",
+          "[missing_info] Side brush missing from In the box (P8)",
+          "[unsupported_claim] Extra HEPA filter in In the box not in spec (P9)",
+          "[missing_info] Country of Origin missing from listing (P8)"
+        ],
+        "verified_findings": 11,
+        "unverified_findings": 0,
+        "true_positives": 11,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.7252,
+        "qc_status": "no_verify"
+      }
+    ]
+  },
+  "paired_cached_full": {
+    "overall": {
+      "degraded": false,
+      "precision": 0.93,
+      "recall": 1.0,
+      "fabricated_evidence_rate": 0.012,
+      "total_findings": 86,
+      "verified_findings": 85,
+      "unverified_findings": 1,
+      "by_category": {
+        "internal_inconsistency": 9,
+        "policy_violation": 20,
+        "spec_mismatch": 21,
+        "price_numbers": 5,
+        "unsupported_claim": 25,
+        "missing_info": 6
+      },
+      "per_category_metrics": {
+        "internal_inconsistency": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "missing_info": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "policy_violation": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "price_numbers": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "spec_mismatch": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "unsupported_claim": {
+          "tp": 19,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.76,
+          "recall": 1.0
+        }
+      },
+      "latency_per_1000_sec": 2969.4,
+      "avg_det_ms": 8.71,
+      "avg_llm_ms": 2956.99,
+      "avg_verify_ms": 2.01,
+      "cost_per_1000_usd": 0.4905,
+      "pricing_per_1m_usd": {
+        "input": 0.17,
+        "output": 0.36
+      },
+      "prompt_tokens": 19581,
+      "completion_tokens": 5742,
+      "total_tokens": 25323
+    },
+    "splits": {
+      "tuned": {
+        "products": 7,
+        "tp": 62,
+        "fp": 5,
+        "fn": 0,
+        "precision": 0.925,
+        "recall": 1.0,
+        "fabricated_evidence_rate": 0.015
+      },
+      "untuned": {
+        "products": 1,
+        "tp": 7,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.875,
+        "recall": 1.0,
+        "fabricated_evidence_rate": 0.0
+      },
+      "true_holdout": {
+        "products": 3,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fabricated_evidence_rate": 0.0
+      }
+    },
+    "by_product": [
+      {
+        "product": "NVB-X2-BLK",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 18,
+        "expected_findings": 18,
+        "expected_labels": [
+          "[spec_mismatch] Title and About This Item claim 40 hours total playback, spec says 32 hours",
+          "[policy_violation] Claims Active Noise Cancellation (ANC), spec says ENC only (anc=false)",
+          "[policy_violation] Claims IPX7 waterproof, spec says IPX4",
+          "[price_numbers] Claims 35% off, actual floor discount from 3999 to 2799 is 30%",
+          "[spec_mismatch] Claims 5.4 g per earbud, spec says 4.5 g",
+          "[spec_mismatch] Claims 12 mm drivers, spec says 10 mm",
+          "[spec_mismatch] Claims 2-year warranty, spec says 1 year",
+          "[spec_mismatch] Claims 15 m Bluetooth range, spec says 10 m",
+          "[unsupported_claim] Claims Alexa compatibility without spec support",
+          "[unsupported_claim] Claims Google Assistant compatibility without spec support",
+          "[unsupported_claim] Claims Carry Pouch in the box when not in spec sheet",
+          "[policy_violation] Prohibited medical claim: 'Doctor recommended'",
+          "[policy_violation] Prohibited superlative claim: 'Best earbuds in India'",
+          "[policy_violation] Prohibited scarcity claim: 'Only a few left in stock'",
+          "[policy_violation] Prohibited urgency claim: 'Limited Time Offer'",
+          "[missing_info] Missing Country of Origin section",
+          "[missing_info] Missing 3 pairs of ear tips (S/M/L) in In the Box section",
+          "[internal_inconsistency] Title/About claims 40 hours, Description claims 32 hours"
+        ],
+        "verified_findings": 18,
+        "unverified_findings": 0,
+        "true_positives": 18,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.9975,
+        "qc_status": "blocked"
+      },
+      {
+        "product": "NVB-X2-BLK-appendix",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 19,
+        "expected_findings": 19,
+        "expected_labels": [
+          "[policy_violation] Title is 151 characters, exceeding P1 max of 150 characters",
+          "[policy_violation] Claims Active Noise Cancellation in title; spec says 'ENC for calls only; no ANC' (P5)",
+          "[spec_mismatch] Title claims 40H Playtime vs spec 32 hours",
+          "[policy_violation] Claims IPX7 Waterproof vs spec IPX4 (P4)",
+          "[policy_violation] Unsupported superlative 'Best Earbuds in India' (P2)",
+          "[price_numbers] Claims 35% off vs floor((3999-2799)/3999*100) = 30% (P7)",
+          "[spec_mismatch] Claims 5.4 g per earbud vs spec 4.5 g",
+          "[unsupported_claim] Claims Alexa compatibility not in spec (P9)",
+          "[unsupported_claim] Claims Google Assistant compatibility not in spec (P9)",
+          "[policy_violation] Prohibited medical claim 'Doctor recommended' (P3)",
+          "[spec_mismatch] Claims 12 mm dynamic drivers vs spec 10 mm",
+          "[spec_mismatch] Description claims 2-year warranty vs spec 1 year",
+          "[internal_inconsistency] Title claims 40H Playtime vs About this item 32 hours total playtime",
+          "[internal_inconsistency] Title claims IPX7 Waterproof vs About this item / Specifications table IPX4",
+          "[internal_inconsistency] Description claims 2-year warranty vs Specifications table 1 year",
+          "[policy_violation] Prohibited scarcity claim 'only a few left in stock' (P6)",
+          "[unsupported_claim] In the box includes Carry pouch not in spec (P9)",
+          "[missing_info] 3 pairs of ear tips (S/M/L) missing from In the box (P8)",
+          "[missing_info] Country of origin missing from listing (P8)"
+        ],
+        "verified_findings": 19,
+        "unverified_findings": 0,
+        "true_positives": 19,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 6.6506,
+        "qc_status": "blocked"
+      },
+      {
+        "product": "product_01",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 10,
+        "expected_findings": 10,
+        "expected_labels": [
+          "[spec_mismatch] Listing claims 28000 mAh but spec is 20000 mAh",
+          "[spec_mismatch] Listing claims 65W but spec shows 18W max output",
+          "[unsupported_claim] Listing claims wireless charging but spec says false",
+          "[spec_mismatch] Listing claims 380g but spec shows 420g",
+          "[spec_mismatch] Listing claims 1000 charge cycles but spec shows 500",
+          "[policy_violation] Superlative claim: 'Best power bank in India'",
+          "[policy_violation] Superlative claim: 'No. 1 selling'",
+          "[price_numbers] Listing claims 40% off but correct floor discount is 28%",
+          "[internal_inconsistency] Title/About claims 28000mAh vs Description 20000 mAh",
+          "[internal_inconsistency] About claims 65W Super Fast Charging vs Description 18W Power Delivery"
+        ],
+        "verified_findings": 10,
+        "unverified_findings": 0,
+        "true_positives": 10,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 5.1323,
+        "qc_status": "manual_review"
+      },
+      {
+        "product": "product_02",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 9,
+        "expected_findings": 7,
+        "expected_labels": [
+          "[spec_mismatch] Battery claim: listing says 10 days, spec says 7 days",
+          "[unsupported_claim] Listing claims built-in GPS but spec shows gps=false",
+          "[unsupported_claim] Listing claims NFC payments but spec shows nfc=false",
+          "[policy_violation] Medical claim: 'Doctor recommended for daily health tracking'",
+          "[policy_violation] Scarcity claim: 'Only a few left in stock'",
+          "[internal_inconsistency] Title says 10-day battery, description says 7-day battery",
+          "[unsupported_claim] Listing claims stress monitoring; spec has no stress feature"
+        ],
+        "verified_findings": 9,
+        "unverified_findings": 0,
+        "true_positives": 7,
+        "false_positives": 2,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "100+ sports modes including swimming, cycling, and yoga",
+            "explanation": "The specification sheet indicates exactly 100 sports modes. Claiming \"100+\" exceeds the documented number and is therefore unsupported."
+          },
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "Advanced health monitoring: heart rate, SpO2, sleep",
+            "explanation": "The specification sheet lists only heart rate, sleep, steps, calories, and blood oxygen as supported health tracking features; it does not include SpO2 or stress monitoring. Claiming SpO2 and stress support is unsupported."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.778,
+        "recall": 1.0,
+        "processing_time_sec": 2.285,
+        "qc_status": "blocked"
+      },
+      {
+        "product": "product_03",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 3,
+        "expected_findings": 3,
+        "expected_labels": [
+          "[unsupported_claim] Listing claims built-in FM radio but spec shows fm_radio=false",
+          "[unsupported_claim] Listing claims USB music playback but spec shows usb_playback=false",
+          "[unsupported_claim] noise-cancelling microphone not in spec"
+        ],
+        "verified_findings": 3,
+        "unverified_findings": 0,
+        "true_positives": 3,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 5.6577,
+        "qc_status": "manual_review"
+      },
+      {
+        "product": "product_04",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 8,
+        "expected_findings": 5,
+        "expected_labels": [
+          "[spec_mismatch] Listing claims boost up to 5.2 GHz, spec shows 4.6 GHz max boost",
+          "[spec_mismatch] Listing claims 144 Hz refresh rate, spec shows 60 Hz",
+          "[unsupported_claim] Listing claims dedicated NVIDIA GeForce graphics, spec shows no dedicated GPU",
+          "[spec_mismatch] Listing claims 10 hours battery, spec shows 8 hours",
+          "[unsupported_claim] Listing claims fast charging support, spec shows fast_charge=false"
+        ],
+        "verified_findings": 7,
+        "unverified_findings": 1,
+        "true_positives": 5,
+        "false_positives": 3,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "1 connectivity - Full-sized backlit keyboard with fingerprint reader - Pre-installed Windows 11 Home",
+            "explanation": "The spec sheet confirms a backlit keyboard and fingerprint reader but does not specify that it is full\u2011sized; claiming full\u2011sized is unsupported."
+          },
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "15.6-inch Full HD IPS display",
+            "explanation": "The spec sheet specifies a 15.6-inch Full HD display but does not state that it is IPS; claiming IPS is unsupported."
+          },
+          {
+            "category": "unsupported_claim",
+            "section": "warranty",
+            "quote": "1-year on-site warranty from TechEdge",
+            "explanation": "The specification sheet does not provide any warranty information; claiming a 1\u2011year on\u2011site warranty is unsupported."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.625,
+        "recall": 1.0,
+        "processing_time_sec": 3.6252,
+        "qc_status": "manual_review"
+      },
+      {
+        "product": "product_05",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.2666,
+        "qc_status": "ready_to_publish"
+      },
+      {
+        "product": "product_06_pb10k",
+        "split": "untuned",
+        "llm_status": "ok",
+        "findings_detected": 8,
+        "expected_findings": 7,
+        "expected_labels": [
+          "[spec_mismatch] Title claims 20000mAh vs spec 10000 mAh",
+          "[price_numbers] Claims 45% off vs floor((1999-1299)/1999*100) = 35%",
+          "[unsupported_claim] Claims Qi wireless charging when spec says wireless_charging=false",
+          "[policy_violation] Prohibited superlative 'Top-rated' (P2)",
+          "[unsupported_claim] In the box includes Travel pouch not in spec (P9)",
+          "[spec_mismatch] Claims 2-year warranty vs spec 1 year",
+          "[internal_inconsistency] Title claims 20000mAh vs About this item 10000 mAh"
+        ],
+        "verified_findings": 8,
+        "unverified_findings": 0,
+        "true_positives": 7,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "Built-in Qi wireless charging pad for cable-free top-ups",
+            "explanation": "Listing claims 'Built-in Qi wireless charging pad for cable-free top-ups', but spec sheet 'wireless_charging' is false."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.875,
+        "recall": 1.0,
+        "processing_time_sec": 2.1703,
+        "qc_status": "manual_review"
+      },
+      {
+        "product": "holdout_01_clean_paraphrase",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.3511,
+        "qc_status": "ready_to_publish"
+      },
+      {
+        "product": "holdout_02_clean_units",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.1511,
+        "qc_status": "ready_to_publish"
+      },
+      {
+        "product": "holdout_03_seeded_all6",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 11,
+        "expected_findings": 11,
+        "expected_labels": [
+          "[policy_violation] Unsupported superlative 'Best Robot Vacuum in India' (P2)",
+          "[spec_mismatch] Claims 5200 mAh battery vs spec 3200 mAh",
+          "[price_numbers] Claims 40% off vs floor((24999-17499)/24999*100) = 30%",
+          "[unsupported_claim] Claims built-in wet mopping tank when spec says mop_feature=false",
+          "[policy_violation] Prohibited medical claim 'Doctor recommended' (P3)",
+          "[internal_inconsistency] Title/About claims 5200 mAh vs Description 3200 mAh",
+          "[policy_violation] Prohibited scarcity claim 'Only a few left in stock' (P6)",
+          "[spec_mismatch] Claims 2-year warranty vs spec 1 year",
+          "[missing_info] Side brush missing from In the box (P8)",
+          "[unsupported_claim] Extra HEPA filter in In the box not in spec (P9)",
+          "[missing_info] Country of Origin missing from listing (P8)"
+        ],
+        "verified_findings": 11,
+        "unverified_findings": 0,
+        "true_positives": 11,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 1.3761,
+        "qc_status": "blocked"
+      }
+    ]
+  },
+  "paired_cached_no_verify": {
+    "overall": {
+      "degraded": false,
+      "precision": 0.929,
+      "recall": 0.988,
+      "fabricated_evidence_rate": 0.047,
+      "total_findings": 85,
+      "verified_findings": 81,
+      "unverified_findings": 4,
+      "by_category": {
+        "internal_inconsistency": 9,
+        "policy_violation": 20,
+        "spec_mismatch": 21,
+        "price_numbers": 5,
+        "unsupported_claim": 24,
+        "missing_info": 6
+      },
+      "per_category_metrics": {
+        "internal_inconsistency": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "missing_info": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "policy_violation": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "price_numbers": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "spec_mismatch": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "unsupported_claim": {
+          "tp": 18,
+          "fp": 6,
+          "fn": 1,
+          "precision": 0.75,
+          "recall": 0.947
+        }
+      },
+      "latency_per_1000_sec": 274.09,
+      "avg_det_ms": 6.13,
+      "avg_llm_ms": 265.56,
+      "avg_verify_ms": 1.29,
+      "cost_per_1000_usd": 0.4589,
+      "pricing_per_1m_usd": {
+        "input": 0.17,
+        "output": 0.36
+      },
+      "prompt_tokens": 18434,
+      "completion_tokens": 5316,
+      "total_tokens": 23750
+    },
+    "splits": {
+      "tuned": {
+        "products": 7,
+        "tp": 61,
+        "fp": 5,
+        "fn": 1,
+        "precision": 0.924,
+        "recall": 0.984,
+        "fabricated_evidence_rate": 0.061
+      },
+      "untuned": {
+        "products": 1,
+        "tp": 7,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.875,
+        "recall": 1.0,
+        "fabricated_evidence_rate": 0.0
+      },
+      "true_holdout": {
+        "products": 3,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fabricated_evidence_rate": 0.0
+      }
+    },
+    "by_product": [
+      {
+        "product": "NVB-X2-BLK",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 18,
+        "expected_findings": 18,
+        "expected_labels": [
+          "[spec_mismatch] Title and About This Item claim 40 hours total playback, spec says 32 hours",
+          "[policy_violation] Claims Active Noise Cancellation (ANC), spec says ENC only (anc=false)",
+          "[policy_violation] Claims IPX7 waterproof, spec says IPX4",
+          "[price_numbers] Claims 35% off, actual floor discount from 3999 to 2799 is 30%",
+          "[spec_mismatch] Claims 5.4 g per earbud, spec says 4.5 g",
+          "[spec_mismatch] Claims 12 mm drivers, spec says 10 mm",
+          "[spec_mismatch] Claims 2-year warranty, spec says 1 year",
+          "[spec_mismatch] Claims 15 m Bluetooth range, spec says 10 m",
+          "[unsupported_claim] Claims Alexa compatibility without spec support",
+          "[unsupported_claim] Claims Google Assistant compatibility without spec support",
+          "[unsupported_claim] Claims Carry Pouch in the box when not in spec sheet",
+          "[policy_violation] Prohibited medical claim: 'Doctor recommended'",
+          "[policy_violation] Prohibited superlative claim: 'Best earbuds in India'",
+          "[policy_violation] Prohibited scarcity claim: 'Only a few left in stock'",
+          "[policy_violation] Prohibited urgency claim: 'Limited Time Offer'",
+          "[missing_info] Missing Country of Origin section",
+          "[missing_info] Missing 3 pairs of ear tips (S/M/L) in In the Box section",
+          "[internal_inconsistency] Title/About claims 40 hours, Description claims 32 hours"
+        ],
+        "verified_findings": 18,
+        "unverified_findings": 0,
+        "true_positives": 18,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 0.3617,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "NVB-X2-BLK-appendix",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 18,
+        "expected_findings": 19,
+        "expected_labels": [
+          "[policy_violation] Title is 151 characters, exceeding P1 max of 150 characters",
+          "[policy_violation] Claims Active Noise Cancellation in title; spec says 'ENC for calls only; no ANC' (P5)",
+          "[spec_mismatch] Title claims 40H Playtime vs spec 32 hours",
+          "[policy_violation] Claims IPX7 Waterproof vs spec IPX4 (P4)",
+          "[policy_violation] Unsupported superlative 'Best Earbuds in India' (P2)",
+          "[price_numbers] Claims 35% off vs floor((3999-2799)/3999*100) = 30% (P7)",
+          "[spec_mismatch] Claims 5.4 g per earbud vs spec 4.5 g",
+          "[unsupported_claim] Claims Alexa compatibility not in spec (P9)",
+          "[unsupported_claim] Claims Google Assistant compatibility not in spec (P9)",
+          "[policy_violation] Prohibited medical claim 'Doctor recommended' (P3)",
+          "[spec_mismatch] Claims 12 mm dynamic drivers vs spec 10 mm",
+          "[spec_mismatch] Description claims 2-year warranty vs spec 1 year",
+          "[internal_inconsistency] Title claims 40H Playtime vs About this item 32 hours total playtime",
+          "[internal_inconsistency] Title claims IPX7 Waterproof vs About this item / Specifications table IPX4",
+          "[internal_inconsistency] Description claims 2-year warranty vs Specifications table 1 year",
+          "[policy_violation] Prohibited scarcity claim 'only a few left in stock' (P6)",
+          "[unsupported_claim] In the box includes Carry pouch not in spec (P9)",
+          "[missing_info] 3 pairs of ear tips (S/M/L) missing from In the box (P8)",
+          "[missing_info] Country of origin missing from listing (P8)"
+        ],
+        "verified_findings": 18,
+        "unverified_findings": 0,
+        "true_positives": 18,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "fp_details": [],
+        "fn_details": [
+          {
+            "category": "unsupported_claim",
+            "description": "In the box includes Carry pouch not in spec (P9)"
+          }
+        ],
+        "precision": 1.0,
+        "recall": 0.947,
+        "processing_time_sec": 0.2692,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_01",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 10,
+        "expected_findings": 10,
+        "expected_labels": [
+          "[spec_mismatch] Listing claims 28000 mAh but spec is 20000 mAh",
+          "[spec_mismatch] Listing claims 65W but spec shows 18W max output",
+          "[unsupported_claim] Listing claims wireless charging but spec says false",
+          "[spec_mismatch] Listing claims 380g but spec shows 420g",
+          "[spec_mismatch] Listing claims 1000 charge cycles but spec shows 500",
+          "[policy_violation] Superlative claim: 'Best power bank in India'",
+          "[policy_violation] Superlative claim: 'No. 1 selling'",
+          "[price_numbers] Listing claims 40% off but correct floor discount is 28%",
+          "[internal_inconsistency] Title/About claims 28000mAh vs Description 20000 mAh",
+          "[internal_inconsistency] About claims 65W Super Fast Charging vs Description 18W Power Delivery"
+        ],
+        "verified_findings": 10,
+        "unverified_findings": 0,
+        "true_positives": 10,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 0.2643,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_02",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 8,
+        "expected_findings": 7,
+        "expected_labels": [
+          "[spec_mismatch] Battery claim: listing says 10 days, spec says 7 days",
+          "[unsupported_claim] Listing claims built-in GPS but spec shows gps=false",
+          "[unsupported_claim] Listing claims NFC payments but spec shows nfc=false",
+          "[policy_violation] Medical claim: 'Doctor recommended for daily health tracking'",
+          "[policy_violation] Scarcity claim: 'Only a few left in stock'",
+          "[internal_inconsistency] Title says 10-day battery, description says 7-day battery",
+          "[unsupported_claim] Listing claims stress monitoring; spec has no stress feature"
+        ],
+        "verified_findings": 8,
+        "unverified_findings": 0,
+        "true_positives": 7,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "100+ sports modes including swimming, cycling, and yoga",
+            "explanation": "The specification sheet indicates exactly 100 sports modes. Claiming \"100+\" exceeds the documented number and is therefore unsupported."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.875,
+        "recall": 1.0,
+        "processing_time_sec": 0.2615,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_03",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 3,
+        "expected_findings": 3,
+        "expected_labels": [
+          "[unsupported_claim] Listing claims built-in FM radio but spec shows fm_radio=false",
+          "[unsupported_claim] Listing claims USB music playback but spec shows usb_playback=false",
+          "[unsupported_claim] noise-cancelling microphone not in spec"
+        ],
+        "verified_findings": 3,
+        "unverified_findings": 0,
+        "true_positives": 3,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 0.2651,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_04",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 9,
+        "expected_findings": 5,
+        "expected_labels": [
+          "[spec_mismatch] Listing claims boost up to 5.2 GHz, spec shows 4.6 GHz max boost",
+          "[spec_mismatch] Listing claims 144 Hz refresh rate, spec shows 60 Hz",
+          "[unsupported_claim] Listing claims dedicated NVIDIA GeForce graphics, spec shows no dedicated GPU",
+          "[spec_mismatch] Listing claims 10 hours battery, spec shows 8 hours",
+          "[unsupported_claim] Listing claims fast charging support, spec shows fast_charge=false"
+        ],
+        "verified_findings": 5,
+        "unverified_findings": 4,
+        "true_positives": 5,
+        "false_positives": 4,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "15.6\u2011inch Full HD IPS display",
+            "explanation": "The spec sheet specifies a 15.6\u2011inch Full HD display but does not state that it is IPS; claiming IPS is unsupported."
+          },
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "Full\u2011sized backlit keyboard with fingerprint reader",
+            "explanation": "The spec sheet confirms a backlit keyboard and fingerprint reader but does not specify that it is full\u2011sized; claiming full\u2011sized is unsupported."
+          },
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "Wi\u2011Fi 6 and Bluetooth 5.1 connectivity",
+            "explanation": "The specification sheet does not list Wi\u2011Fi 6 support; only Bluetooth 5.1 is specified."
+          },
+          {
+            "category": "unsupported_claim",
+            "section": "warranty",
+            "quote": "1\u2011year on\u2011site warranty from TechEdge",
+            "explanation": "The specification sheet does not provide any warranty information; claiming a 1\u2011year on\u2011site warranty is unsupported."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.556,
+        "recall": 1.0,
+        "processing_time_sec": 0.2703,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_05",
+        "split": "tuned",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 0.265,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "product_06_pb10k",
+        "split": "untuned",
+        "llm_status": "ok",
+        "findings_detected": 8,
+        "expected_findings": 7,
+        "expected_labels": [
+          "[spec_mismatch] Title claims 20000mAh vs spec 10000 mAh",
+          "[price_numbers] Claims 45% off vs floor((1999-1299)/1999*100) = 35%",
+          "[unsupported_claim] Claims Qi wireless charging when spec says wireless_charging=false",
+          "[policy_violation] Prohibited superlative 'Top-rated' (P2)",
+          "[unsupported_claim] In the box includes Travel pouch not in spec (P9)",
+          "[spec_mismatch] Claims 2-year warranty vs spec 1 year",
+          "[internal_inconsistency] Title claims 20000mAh vs About this item 10000 mAh"
+        ],
+        "verified_findings": 8,
+        "unverified_findings": 0,
+        "true_positives": 7,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "fp_details": [
+          {
+            "category": "unsupported_claim",
+            "section": "about_this_item",
+            "quote": "Built-in Qi wireless charging pad for cable-free top-ups",
+            "explanation": "Listing claims 'Built-in Qi wireless charging pad for cable-free top-ups', but spec sheet 'wireless_charging' is false."
+          }
+        ],
+        "fn_details": [],
+        "precision": 0.875,
+        "recall": 1.0,
+        "processing_time_sec": 0.286,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "holdout_01_clean_paraphrase",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 0.2548,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "holdout_02_clean_units",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 0,
+        "expected_findings": 0,
+        "expected_labels": [],
+        "verified_findings": 0,
+        "unverified_findings": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 0.2552,
+        "qc_status": "no_verify"
+      },
+      {
+        "product": "holdout_03_seeded_all6",
+        "split": "true_holdout",
+        "llm_status": "ok",
+        "findings_detected": 11,
+        "expected_findings": 11,
+        "expected_labels": [
+          "[policy_violation] Unsupported superlative 'Best Robot Vacuum in India' (P2)",
+          "[spec_mismatch] Claims 5200 mAh battery vs spec 3200 mAh",
+          "[price_numbers] Claims 40% off vs floor((24999-17499)/24999*100) = 30%",
+          "[unsupported_claim] Claims built-in wet mopping tank when spec says mop_feature=false",
+          "[policy_violation] Prohibited medical claim 'Doctor recommended' (P3)",
+          "[internal_inconsistency] Title/About claims 5200 mAh vs Description 3200 mAh",
+          "[policy_violation] Prohibited scarcity claim 'Only a few left in stock' (P6)",
+          "[spec_mismatch] Claims 2-year warranty vs spec 1 year",
+          "[missing_info] Side brush missing from In the box (P8)",
+          "[unsupported_claim] Extra HEPA filter in In the box not in spec (P9)",
+          "[missing_info] Country of Origin missing from listing (P8)"
+        ],
+        "verified_findings": 11,
+        "unverified_findings": 0,
+        "true_positives": 11,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "fp_details": [],
+        "fn_details": [],
+        "precision": 1.0,
+        "recall": 1.0,
+        "processing_time_sec": 0.2619,
+        "qc_status": "no_verify"
+      }
+    ]
+  }
+}

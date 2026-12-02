@@ -1,0 +1,75 @@
+{
+  "brand": "TechEdge",
+  "product_name": "TechEdge ProBook 15 Laptop",
+  "sku": "TE-PB15-I5-512",
+  "category": "Laptop",
+  "pricing": {
+    "mrp": 75990,
+    "selling_price": 59990,
+    "currency": "INR"
+  },
+  "processor": {
+    "brand": "Intel",
+    "model": "Core i5-1335U",
+    "generation": 13,
+    "cores": 10,
+    "threads": 12,
+    "base_ghz": 1.3,
+    "boost_ghz": 4.6
+  },
+  "ram": {
+    "size_gb": 16,
+    "type": "DDR5",
+    "speed_mhz": 4800
+  },
+  "storage": {
+    "primary_gb": 512,
+    "type": "SSD",
+    "interface": "NVMe PCIe 4.0"
+  },
+  "display": {
+    "size_inches": 15.6,
+    "resolution": "1920x1080",
+    "type": "IPS",
+    "refresh_rate_hz": 60,
+    "brightness_nits": 300
+  },
+  "graphics": {
+    "integrated": "Intel Iris Xe",
+    "dedicated": false
+  },
+  "battery": {
+    "capacity_wh": 54,
+    "life_hours": 8,
+    "fast_charge": false
+  },
+  "ports": {
+    "usb_a_3": 2,
+    "usb_c": 1,
+    "hdmi": true,
+    "sd_card": true,
+    "headphone_jack": true
+  },
+  "connectivity": {
+    "wifi": "Wi-Fi 6",
+    "bluetooth": "5.1"
+  },
+  "weight_kg": 1.75,
+  "os": "Windows 11 Home",
+  "backlit_keyboard": true,
+  "fingerprint_reader": true,
+  "webcam": {
+    "resolution": "720p",
+    "ir": false
+  },
+  "in_the_box": [
+    "TechEdge ProBook 15 Laptop",
+    "65W Power Adapter",
+    "User Manual"
+  ],
+  "warranty": {
+    "duration": "1 year",
+    "type": "On-site Warranty"
+  },
+  "country_of_origin": "China"
+}

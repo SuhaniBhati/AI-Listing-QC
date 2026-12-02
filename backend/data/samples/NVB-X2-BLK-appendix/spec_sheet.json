@@ -1,0 +1,33 @@
+{
+  "sku": "NVB-X2-BLK",
+  "product_name": "Nuvo Buds X2 True Wireless Earbuds",
+  "brand": "Nuvo",
+  "category": "Electronics > Audio > Earbuds",
+  "colour": "Midnight Black",
+  "mrp_inr": 3999,
+  "selling_price_inr": 2799,
+  "bluetooth_version": "5.3",
+  "battery": {
+    "earbud_hours": 8,
+    "total_with_case_hours": 32,
+    "case_capacity_mah": 400
+  },
+  "charging": {
+    "port": "USB Type-C",
+    "fast_charge": "10 min charge = 90 min playback"
+  },
+  "water_resistance": "IPX4 (splash and sweat resistant)",
+  "noise_cancellation": "ENC for calls only; no ANC",
+  "driver_size_mm": 10,
+  "weight_per_earbud_g": 4.5,
+  "in_the_box": [
+    "Earbuds",
+    "Charging case",
+    "USB Type-C cable",
+    "3 pairs of ear tips (S/M/L)",
+    "User manual"
+  ],
+  "warranty": "1 year manufacturer warranty",
+  "country_of_origin": "India",
+  "seller_notes": ""
+}

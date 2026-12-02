@@ -1,0 +1,48 @@
+{
+  "brand": "FitPro",
+  "product_name": "FitPro Nova Smartwatch",
+  "sku": "FP-NOVA-BLK",
+  "category": "Smartwatch",
+  "pricing": {
+    "mrp": 4999,
+    "selling_price": 3499,
+    "currency": "INR"
+  },
+  "display": {
+    "type": "AMOLED",
+    "size_inches": 1.7,
+    "resolution": "368x448"
+  },
+  "battery": {
+    "capacity_mah": 300,
+    "life_days": 7,
+    "charging_hours": 2
+  },
+  "water_resistance": "IP68",
+  "sensors": ["heart rate", "SpO2", "accelerometer", "gyroscope"],
+  "gps": false,
+  "nfc": false,
+  "compatibility": {
+    "android": true,
+    "ios": true,
+    "min_android": "6.0",
+    "min_ios": "11"
+  },
+  "health_tracking": ["steps", "calories", "sleep", "heart rate", "blood oxygen"],
+  "sports_modes": 100,
+  "strap": {
+    "material": "Silicone",
+    "width_mm": 20
+  },
+  "weight_grams": 32,
+  "in_the_box": [
+    "FitPro Nova Smartwatch",
+    "Magnetic Charging Cable",
+    "User Manual"
+  ],
+  "warranty": {
+    "duration": "1 year",
+    "type": "Manufacturer Warranty"
+  },
+  "country_of_origin": "China"
+}

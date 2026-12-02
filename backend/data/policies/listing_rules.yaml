@@ -1,0 +1,53 @@
+# Marketplace Listing Rules
+# Machine-readable rules consumed by the QC agent.
+# Edit this file to change policy thresholds without code changes.
+
+title:
+  max_chars: 150
+  must_start_with_brand: true
+
+price:
+  discount_formula: "(mrp - selling_price) / mrp * 100"
+  rounding: floor
+  max_discount_overstatement_pct: 1
+
+required_fields:
+  - warranty
+  - in_the_box
+  - country_of_origin
+
+claims:
+  waterproof_min_ip_rating: IPX7
+  anc_requires_spec_field: true
+
+prohibited_claims:
+  superlatives:
+    - best
+    - "no. 1"
+    - "#1"
+    - top-rated
+    - "world's best"
+    - best-selling
+
+  medical:
+    - doctor recommended
+    - clinically proven
+    - medically approved
+    - fda approved
+    - heals
+    - cures
+
+  scarcity:
+    - only a few left
+    - limited stock
+    - selling fast
+    - almost sold out
+    - only 3 remaining
+    - limited time
+
+in_the_box:
+  require_explicit_list: true
+
+numeric_tolerance:
+  percentage: 0.5     # max allowed percentage deviation for numeric claims
+  absolute: 0.1       # max allowed absolute deviation for numeric claims

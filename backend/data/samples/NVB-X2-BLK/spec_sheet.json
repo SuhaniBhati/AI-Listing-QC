@@ -1,0 +1,65 @@
+{
+  "brand": "Nuvo",
+  "product_name": "Nuvo Buds X2 True Wireless Earbuds",
+  "sku": "NVB-X2-BLK",
+  "color": "Black",
+  "category": "True Wireless Earbuds",
+  "pricing": {
+    "mrp": 3999,
+    "selling_price": 2799,
+    "currency": "INR"
+  },
+  "bluetooth": {
+    "version": "5.3",
+    "range_meters": 10
+  },
+  "battery": {
+    "per_earbud_hours": 8,
+    "total_with_case_hours": 32,
+    "case_capacity_mah": 400,
+    "charging_time_hours": 1.5,
+    "quick_charge": true,
+    "quick_charge_minutes": 10,
+    "quick_charge_hours": 1.5
+  },
+  "water_resistance": "IPX4",
+  "noise_cancellation": {
+    "type": "ENC",
+    "anc": false,
+    "enc": true,
+    "passive_isolation": true
+  },
+  "driver_size_mm": 10,
+  "weight_grams": 4.5,
+  "warranty": {
+    "duration": "1 year",
+    "type": "Manufacturer Warranty"
+  },
+  "country_of_origin": "India",
+  "in_the_box": [
+    "Nuvo Buds X2 Earbuds (pair)",
+    "Charging Case",
+    "USB Type-C Cable",
+    "Ear Tips - Small (1 pair)",
+    "Ear Tips - Medium (1 pair)",
+    "Ear Tips - Large (1 pair)",
+    "User Manual"
+  ],
+  "connectivity": {
+    "type": "True Wireless",
+    "touch_controls": true,
+    "auto_connect": true
+  },
+  "compatibility": {
+    "android": true,
+    "ios": true,
+    "alexa": false,
+    "google_assistant": false,
+    "siri": false
+  },
+  "codec": ["SBC", "AAC"],
+  "microphone": {
+    "type": "MEMS",
+    "count": 2
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "brand": "SoundWave",
+  "product_name": "SoundWave Boom 360 Bluetooth Speaker",
+  "sku": "SW-BOOM-360-BLU",
+  "category": "Bluetooth Speaker",
+  "pricing": {
+    "mrp": 5999,
+    "selling_price": 3999,
+    "currency": "INR"
+  },
+  "battery": {
+    "capacity_mah": 3000,
+    "playback_hours": 12,
+    "charging_hours": 3
+  },
+  "bluetooth": {
+    "version": "5.0",
+    "range_meters": 15
+  },
+  "water_resistance": "IPX5",
+  "output_watts": 20,
+  "drivers": {
+    "count": 2,
+    "size_inches": 2
+  },
+  "features": {
+    "360_sound": true,
+    "stereo_pairing": true,
+    "bass_boost": true,
+    "fm_radio": false,
+    "aux_in": true,
+    "usb_playback": false,
+    "built_in_mic": true,
+    "speakerphone": true
+  },
+  "weight_grams": 850,
+  "dimensions_mm": {
+    "diameter": 90,
+    "height": 170
+  },
+  "in_the_box": [
+    "SoundWave Boom 360 Speaker",
+    "USB-C Charging Cable",
+    "Aux Cable",
+    "User Manual"
+  ],
+  "warranty": {
+    "duration": "1 year",
+    "type": "Manufacturer Warranty"
+  },
+  "country_of_origin": "China"
+}
