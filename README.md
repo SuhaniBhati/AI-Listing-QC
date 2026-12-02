@@ -352,12 +352,3 @@ The two clean-paraphrase holdouts (`holdout_01_clean_paraphrase`, `holdout_02_cl
 - **Frontend dashboard aggregation**: No dedicated `/api/dashboard` endpoint; the UI walks paginated `/api/listings` and per-listing `/findings` (`maxPages=10`).
 
 ---
-
-## L. Demo Video Checklist (5–8 Minutes)
-
-1. **Architecture & Policy-as-Data** (`1 min`): Show Mermaid pipeline, `content_policy.md`, and `listing_rules.yaml`.
-2. **Agent Flow** (`1 min`): Briefly walk through `deterministic_validator.py`, `qc_agent.py`, `verification_service.py`, and `routing_service.py`.
-3. **Single QC Run** (`1.5 min`): Upload `NVB-X2-BLK` in UI (`/check`), inspect highlighted quotes in Markdown viewer and `SpecSheetViewer`.
-4. **Reviewer Actions** (`1.5 min`): Approve/reject a finding (`/findings/{id}`) and show `qc_status` recalculation (`blocked` → `manual_review` / `ready_to_publish`).
-5. **Batch Run + Live SSE** (`1 min`): Submit a multi-product batch on `/batch` and show live progress updates.
-6. **Evaluation & Tests** (`1 min`): Show `pytest -v` (`72 passed`) and `evaluate_agent.py` (`P=0.929`, `R=0.988`, `fabricated=0.000`, `true_holdout` `P=1.000 / R=1.000`).

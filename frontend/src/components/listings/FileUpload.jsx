@@ -4,13 +4,6 @@ import { formatBytes } from '../../utils/formatters'
 import { getExtension } from '../../utils/files'
 import { UPLOAD_RULES } from '../../utils/constants'
 
-/**
- * Controlled single-file picker with drag & drop.
- * - value: File | null, onChange(file | null)
- * - extension: required extension, e.g. ".md"
- * - validate(file): optional async check returning an error string or null
- * An invalid file never replaces the current value; the error is shown instead.
- */
 export default function FileUpload({
   label,
   description,
@@ -37,9 +30,15 @@ export default function FileUpload({
     }
 
     const file = fileList[0]
-    const ext = getExtension(file.name)
-    if (ext !== extension) {
-      setError(`Only ${extension} files are accepted (this file is ${ext ? `"${ext}"` : 'missing an extension'}).`)
+    const ext = (getExtension(file.name) || '').toLowerCase()
+    const accepted = extension
+      .split(',')
+      .map((e) => e.trim().toLowerCase())
+      .filter(Boolean)
+    if (!accepted.includes(ext)) {
+      setError(
+        `Only ${accepted.join(' or ')} files are accepted (this file is ${ext ? `"${ext}"` : 'missing an extension'}).`,
+      )
       return
     }
     if (file.size === 0) {
